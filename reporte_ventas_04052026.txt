@@ -1,0 +1,5 @@
+--- INICIO DE REPORTE DIARIO ---
+Fecha: 2026-05-04 11:06:04 | Cat: VIP | Cant: 1 | Total: $1500.0 | Asientos: F5-C2
+--- REPORTE DE VENTAS ---
+Fecha: 2026-05-04 11:21:03 | Cat: VIP | Cant: 1 | Total: $1500.0 | Asientos: VIP-F0-C0
+Fecha: 2026-05-04 11:21:03 | Cat: General | Cant: 1 | Total: $400.0 | Asientos: General-F5-C10
